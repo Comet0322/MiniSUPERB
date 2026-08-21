@@ -1,3 +1,5 @@
+
+
 # MiniSUPERB
  **NOTE: This repository is still under development. Some features may not be fully functional.**
 
@@ -116,7 +118,7 @@ The following upstream models are supported:
     cd LibriMix 
     ./generate_librimix_ss.sh DataStorage
     ```
-2. Check the unzipped voicebank directory structure
+2. Check the generated Libri2Mix directory structure
     ```bash
     DataStorage
         └── Libri2Mix/
